@@ -14,9 +14,9 @@ const A5_300DPI_HEIGHT = 1762; // 2500 / (210/148) to maintain aspect ratio
 // a cross-origin (CORS) hozzáférést. Nem minden kép URL fog működni.
 // A picsum.photos és az Imgur direkt linkjei általában jók.
 const BACKGROUNDS = [
-    'https://www.mifotografia.hu/wp-content/uploads/2025/06/StockSnap_OLRVTGAAS2-retus-scaled.jpg', // Hegyvidéki táj
-    'https://picsum.photos/id/129/2500/1762',  // Erdei út
-    'https://picsum.photos/id/21/2500/1762'   // Személy a sziklán
+    'https://i.postimg.cc/L69Db2Tf/kariaji03.png', // Hegyvidéki táj
+    'https://i.postimg.cc/T2VGcq7r/leonardo-kino-xl-a-high-quality-professional-photo-of-a-christ-2-40be5baf-197b-4823-b17a-fee78f36fd3.jpg',  // Erdei út
+    'https://i.postimg.cc/dts6xwBk/kariaji07.png'   // Személy a sziklán
 ];
 
 interface CanvasState {
