@@ -1,0 +1,5 @@
+{
+  "name": "Ajándékkártya Generátor",
+  "description": "Egy modern, reszponzív webalkalmazás, amellyel személyre szabott ajándékkártyákat hozhat létre. Válasszon hátteret, írjon üzenetet, vagy használja a Google Gemini AI-t egyedi jókívánságok generálásához, majd exportálja az eredményt JPG vagy PNG formátumban.",
+  "requestFramePermissions": []
+}
